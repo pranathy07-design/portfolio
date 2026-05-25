@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pranathy | OOR Cabs Marketing</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <script src="https://unpkg.com/@mui/material@5.15.15/umd/material-ui.production.min.js"></script>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #0B1020;
+      color: #ffffff;
+    }
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      background: radial-gradient(circle at top left, #005BFF 0%, #0B1020 45%, #00D95F 120%);
+      padding: 80px 24px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.12);
+      backdrop-filter: blur(12px);
+      margin-bottom: 24px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .highlight {
+      color: #00D95F;
+    }
+
+    .glass-card {
+      background: rgba(255,255,255,0.12) !important;
+      border: 1px solid rgba(255,255,255,0.2);
+      backdrop-filter: blur(18px);
+      color: #ffffff !important;
+      border-radius: 32px !important;
+      box-shadow: 0 24px 70px rgba(0,0,0,0.35) !important;
+    }
+
+    .green-panel {
+      background: #00D95F;
+      color: #0B1020;
+      padding: 32px;
+      border-radius: 28px;
+      margin-bottom: 24px;
+    }
+
+    .work-section {
+      background: #ffffff;
+      color: #0B1020;
+      padding: 90px 24px;
+    }
+
+    .final-section {
+      background: #0B1020;
+      color: #ffffff;
+      padding: 90px 24px;
+      text-align: center;
+    }
+
+    .work-card {
+      border-radius: 24px !important;
+      box-shadow: 0 16px 40px rgba(11,16,32,0.10) !important;
+      height: 100%;
+    }
+
+    .number-circle {
+      width: 44px;
+      height: 44px;
+      border-radius: 16px;
+      background: #005BFF;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+
+  <script type="text/babel">
+    const {
+      Box,
+      Button,
+      Card,
+      CardContent,
+      Chip,
+      Container,
+      Grid,
+      Typography,
+      ThemeProvider,
+      createTheme
+    } = MaterialUI;
+
+    const theme = createTheme({
+      typography: {
+        fontFamily: 'Poppins, sans-serif'
+      },
+      palette: {
+        primary: { main: '#005BFF' },
+        secondary: { main: '#00D95F' }
+      }
+    });
+
+    function App() {
+      const works = [
+        'Instagram carousel concepts',
+        'Driver recruitment campaigns',
+        'Women driver awareness content',
+        'E-auto benefit posts',
+        'Competitor reel insights',
+        'Marketing rule book support'
+      ];
+
+      return (
+        <ThemeProvider theme={theme}>
+          <Box className="hero">
+            <Container maxWidth="lg">
+              <Grid container spacing={6} alignItems="center">
+                <Grid item xs={12} md={6}>
+                  <div className="badge">✨ OOR Cabs Marketing Intern</div>
+
+                  <Typography variant="h1" sx={{ fontSize: { xs: 42, md: 68 }, fontWeight: 800, lineHeight: 1.05, mb: 3 }}>
+                    Hi, I’m <span className="highlight">Pranathy</span>.
+                    <br />I create local-first mobility content.
+                  </Typography>
+
+                  <Typography sx={{ fontSize: 18, color: 'rgba(255,255,255,0.82)', maxWidth: 560, mb: 4 }}>
+                    I work on social media campaigns, driver recruitment creatives, carousel drafts, captions, and organic content ideas for OOR Cabs in Trichy.
+                  </Typography>
+
+                  <Box sx={{ display: 'flex', gap: 2, flexWrap: 'wrap' }}>
+                    <Button variant="contained" color="secondary" size="large" sx={{ borderRadius: 4, px: 4, py: 1.6, color: '#0B1020', fontWeight: 800 }}>
+                      View My Work
+                    </Button>
+                    <Button variant="outlined" size="large" sx={{ borderRadius: 4, px: 4, py: 1.6, color: 'white', borderColor: 'rgba(255,255,255,0.35)' }}>
+                      Contact Me
+                    </Button>
+                  </Box>
+                </Grid>
+
+                <Grid item xs={12} md={6}>
+                  <Card className="glass-card">
+                    <CardContent sx={{ p: 4 }}>
+                      <div className="green-panel">
+                        <Typography sx={{ fontSize: 46, mb: 2 }}>🚖</Typography>
+                        <Typography variant="h4" sx={{ fontWeight: 800, mb: 1 }}>
+                          OOR Cabs × Trichy
+                        </Typography>
+                        <Typography sx={{ fontWeight: 600 }}>
+                          Real stories. Local rides. Better reach.
+                        </Typography>
+                      </div>
+
+                      <Grid container spacing={2}>
+                        <Grid item xs={12} sm={6}>
+                          <Box sx={{ p: 3, borderRadius: 4, background: 'rgba(255,255,255,0.10)' }}>
+                            <Typography sx={{ fontSize: 30, mb: 1 }}>📱</Typography>
+                            <Typography sx={{ fontWeight: 800 }}>Social Media</Typography>
+                            <Typography sx={{ color: 'rgba(255,255,255,0.70)', fontSize: 14 }}>
+                              Posts, captions, carousels
+                            </Typography>
+                          </Box>
+                        </Grid>
+                        <Grid item xs={12} sm={6}>
+                          <Box sx={{ p: 3, borderRadius: 4, background: 'rgba(255,255,255,0.10)' }}>
+                            <Typography sx={{ fontSize: 30, mb: 1 }}>📍</Typography>
+                            <Typography sx={{ fontWeight: 800 }}>Local Focus</Typography>
+                            <Typography sx={{ color: 'rgba(255,255,255,0.70)', fontSize: 14 }}>
+                              Trichy-based campaigns
+                            </Typography>
+                          </Box>
+                        </Grid>
+                      </Grid>
+                    </CardContent>
+                  </Card>
+                </Grid>
+              </Grid>
+            </Container>
+          </Box>
+
+          <Box className="work-section">
+            <Container maxWidth="lg">
+              <Typography variant="h3" sx={{ fontWeight: 800, mb: 5 }}>
+                What I Work On
+              </Typography>
+
+              <Grid container spacing={3}>
+                {works.map((item, index) => (
+                  <Grid item xs={12} sm={6} md={4} key={item}>
+                    <Card className="work-card">
+                      <CardContent sx={{ p: 4 }}>
+                        <div className="number-circle">{index + 1}</div>
+                        <Typography sx={{ fontSize: 18, fontWeight: 800 }}>
+                          {item}
+                        </Typography>
+                      </CardContent>
+                    </Card>
+                  </Grid>
+                ))}
+              </Grid>
+            </Container>
+          </Box>
+
+          <Box className="final-section">
+            <Container maxWidth="md">
+              <Typography variant="h3" sx={{ fontWeight: 800, mb: 3 }}>
+                Content that feels real, local, and scroll-stopping.
+              </Typography>
+              <Typography sx={{ color: 'rgba(255,255,255,0.75)', fontSize: 18, mb: 4 }}>
+                My focus is creating OOR Cabs content that avoids generic templates and connects emotionally with drivers, passengers, and the Trichy audience.
+              </Typography>
+              <Chip label="Electric Blue • Electric Green • OOR Style" color="secondary" sx={{ fontWeight: 800, fontSize: 15, px: 2, py: 3, color: '#0B1020' }} />
+            </Container>
+          </Box>
+        </ThemeProvider>
+      );
+    }
+
+    ReactDOM.createRoot(document.getElementById('root')).render(<App />);
+  </script>
+</body>
+</html>
